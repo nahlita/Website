@@ -45,6 +45,18 @@ nav {
     flex-shrink: 0;
 }
 
+body {
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+h1, h2 {
+    font-family: "Playfair Display", serif;
+}
+
+nav {
+    font-family: Arial, sans-serif;
+}
+
 main {
     flex: 1;
 }
