@@ -60,3 +60,44 @@ nav {
 main {
     flex: 1;
 }
+
+
+/* Navigation menu */
+nav {
+    width: 220px;
+    flex-shrink: 0;
+    padding: 30px 20px;
+}
+
+/* Remove bullet points */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Space between menu items */
+nav li {
+    margin-bottom: 25px;
+}
+
+/* Menu links */
+nav a {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    color: black;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+/* When hovering over a link */
+nav a:hover {
+    color: gray;
+}
+nav {
+    position: sticky;
+    top: 30px;
+    align-self: flex-start;
+}
