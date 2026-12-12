@@ -1,4 +1,6 @@
-
+body {
+    background-color: lightblue;
+}
 a {
     color: black;
     text-decoration: none;
@@ -9,6 +11,4 @@ img {
     height: auto;
 }
 
-body {
-    background-color: lightblue;
-}
+
